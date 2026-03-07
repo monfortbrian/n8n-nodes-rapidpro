@@ -42,7 +42,13 @@
 		"lint": "n8n-node lint",
 		"lint:fix": "n8n-node lint --fix",
 		"release": "n8n-node release",
-		"prepublishOnly": "n8n-node prerelease"
+		"prepublishOnly": "n8n-node prerelease",
+		"release-master": "git checkout -b main && npm run release && git checkout master && git branch -D main"
+	},
+	"release-it": {
+		"git": {
+			"requireBranch": "master"
+		}
 	},
 	"files": [
 		"dist"
