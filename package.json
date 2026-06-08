@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-rapidpro",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Connect n8n to RapidPro - automate SMS, WhatsApp, and conversational flows for public health programs, NGOs, government agencies, and community outreach. Manage contacts, trigger flows, broadcast alerts, and integrate with OpenMRS, DHIS2, and any data source n8n supports.",
 	"license": "MIT",
 	"homepage": "https://github.com/monfortbrian/n8n-nodes-rapidpro",
